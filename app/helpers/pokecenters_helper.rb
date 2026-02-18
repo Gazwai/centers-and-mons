@@ -1,0 +1,2 @@
+module PokecentersHelper
+end
