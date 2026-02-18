@@ -11,5 +11,9 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index
-  resources :pokecenters, only: [:index, :show]
+  resources :pokecenters, only: [:index, :show] do
+    resources :pokemons, only: [:create, :new]
+  end
+
+  resources :pokemons, only: [:update, :destroy]
 end
